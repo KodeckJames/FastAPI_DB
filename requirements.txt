@@ -1,0 +1,9 @@
+# requirements.txt
+fastapi[standard]
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-dotenv
+pydantic
+cryptography
+python-multipart
